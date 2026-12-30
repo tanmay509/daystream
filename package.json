@@ -1,0 +1,12 @@
+{
+  "name": "whatsapp-daily-digest",
+  "private": true,
+  "scripts": {
+    "install:all": "npm install --prefix backend && npm install --prefix email-service && npm install --prefix frontend",
+    "dev": "concurrently -n backend,email,web -c green,yellow,cyan \"npm run dev --prefix backend\" \"npm run dev --prefix email-service\" \"npm run dev --prefix frontend\"",
+    "test": "npm test --prefix backend"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}

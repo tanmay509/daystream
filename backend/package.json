@@ -1,0 +1,21 @@
+{
+  "name": "whatsapp-daily-digest-backend",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch src/index.js",
+    "start": "node src/index.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "baileys": "^7.3.1",
+    "cloudinary": "^2.6.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "mongoose": "^9.14.1",
+    "node-cron": "^4.7.0",
+    "pino": "^9.6.0",
+    "qrcode": "^1.5.4"
+  }
+}
